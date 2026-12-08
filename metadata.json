@@ -1,0 +1,6 @@
+{
+  "name": "CalcGenius - Intelligent Magic Calculator",
+  "description": "Intelligent natural language calculator with step-by-step explanations, What-If comparisons, and smart actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
